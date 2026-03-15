@@ -1,0 +1,70 @@
+{
+  "metadata_set_name": "m_H7K9mNpQ3rS5tV8xZ",
+  "metadata_set_display_name": "GenieSpaceMetadata",
+  "fields": {
+    "spaceId": {
+      "hash": "y8hQwF7kqXKT2yF9YjboDE",
+      "type": "string",
+      "displayName": "spaceId"
+    },
+    "warehouseId": {
+      "hash": "mK3nR5bVcX9L2pQ8WjtoHF",
+      "type": "string",
+      "displayName": "warehouseId"
+    },
+    "category": {
+      "hash": "a4bC6dE8fG2hJ5kL7mN9pR",
+      "type": "string",
+      "displayName": "category"
+    },
+    "tableCount": {
+      "hash": "t9uY1wZ3xB5vN7mQ2kR8pL",
+      "type": "int",
+      "displayName": "tableCount"
+    },
+    "hasInstructions": {
+      "hash": "h6jK8nM2qW4eR7tY9uX1vB",
+      "type": "boolean",
+      "displayName": "hasInstructions"
+    },
+    "createdBy": {
+      "hash": "c3vB5nM7kL9pQ2sX4tY6uW",
+      "type": "string",
+      "displayName": "createdBy"
+    },
+    "totalQueries": {
+      "hash": "q7wE9rT2yU4iO6pA8sD1fG",
+      "type": "int",
+      "displayName": "totalQueries"
+    },
+    "uniqueUsers": {
+      "hash": "u2iO5pA7sD9fG1hJ3kL6mN",
+      "type": "int",
+      "displayName": "uniqueUsers"
+    },
+    "lastAccessed": {
+      "hash": "l8aS3dF6gH9jK2mN5bV7xC",
+      "type": "date",
+      "displayName": "lastAccessed"
+    },
+    "avgResponseTime": {
+      "hash": "r4tY6uI8oP1aS3dF5gH7jK",
+      "type": "int",
+      "displayName": "avgResponseTime"
+    }
+  },
+  "simple_mapping": {
+    "spaceId": "y8hQwF7kqXKT2yF9YjboDE",
+    "warehouseId": "mK3nR5bVcX9L2pQ8WjtoHF",
+    "category": "a4bC6dE8fG2hJ5kL7mN9pR",
+    "tableCount": "t9uY1wZ3xB5vN7mQ2kR8pL",
+    "hasInstructions": "h6jK8nM2qW4eR7tY9uX1vB",
+    "createdBy": "c3vB5nM7kL9pQ2sX4tY6uW",
+    "totalQueries": "q7wE9rT2yU4iO6pA8sD1fG",
+    "uniqueUsers": "u2iO5pA7sD9fG1hJ3kL6mN",
+    "lastAccessed": "l8aS3dF6gH9jK2mN5bV7xC",
+    "avgResponseTime": "r4tY6uI8oP1aS3dF5gH7jK"
+  },
+  "fetched_at": "2024-03-05T15:45:00",
+  "_note": "This is a SAMPLE file showing the expected structure. Replace with actual hashes by running 05_fetch_metadata_hashes.py after creating custom metadata fields in Atlan UI."
+}

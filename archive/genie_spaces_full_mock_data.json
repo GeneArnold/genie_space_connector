@@ -1,0 +1,411 @@
+[
+  {
+    "space_id": "01f10ea33fc010dcb2dc604b75ac4336",
+    "title": "Wide World Importers - Processed Gold",
+    "description": "Comprehensive analytics workspace for Wide World Importers processed gold layer data",
+    "warehouse_id": "2b6f29859d604d29",
+    "created_at": "2024-01-15T10:30:00Z",
+    "updated_at": "2024-03-05T14:20:00Z",
+    "created_by": "data.engineer@wideworldimporters.com",
+    "permissions": {
+      "read": ["analysts", "data-scientists", "business-users"],
+      "write": ["data-engineers", "admins"],
+      "admin": ["admins"]
+    },
+    "text_instructions": "When analyzing Wide World Importers data, focus on customer segmentation, order patterns, and inventory optimization. Always consider seasonality in sales trends.",
+    "sample_questions": [
+      "What are the top 10 customers by revenue in the last quarter?",
+      "Show me the monthly sales trend for 2024",
+      "Which products have the highest profit margin?",
+      "What is the average order value by customer category?",
+      "Identify customers with declining order frequency"
+    ],
+    "has_instructions": true,
+    "table_count": 4,
+    "tables": [
+      {
+        "identifier": "wide_world_importers.processed_gold.dim_customer",
+        "description": "Customer dimension table with complete customer profiles",
+        "row_count": 15420,
+        "size_bytes": 5242880,
+        "last_updated": "2024-03-05T00:00:00Z"
+      },
+      {
+        "identifier": "wide_world_importers.processed_gold.dim_employee",
+        "description": "Employee dimension including sales representatives",
+        "row_count": 287,
+        "size_bytes": 163840,
+        "last_updated": "2024-03-04T00:00:00Z"
+      },
+      {
+        "identifier": "wide_world_importers.processed_gold.dim_stockitem",
+        "description": "Product catalog with pricing and inventory details",
+        "row_count": 4521,
+        "size_bytes": 2097152,
+        "last_updated": "2024-03-05T00:00:00Z"
+      },
+      {
+        "identifier": "wide_world_importers.processed_gold.fact_orders",
+        "description": "Order transactions fact table",
+        "row_count": 2847193,
+        "size_bytes": 268435456,
+        "last_updated": "2024-03-05T06:00:00Z"
+      }
+    ],
+    "usage_metrics": {
+      "total_queries": 1543,
+      "unique_users": 47,
+      "avg_queries_per_day": 22,
+      "last_accessed": "2024-03-05T15:30:00Z",
+      "most_active_user": "analyst1@wideworldimporters.com",
+      "avg_response_time_ms": 342
+    },
+    "tags": ["sales", "customers", "orders", "gold-layer", "production"],
+    "category": "Business Analytics"
+  },
+  {
+    "space_id": "01f0f305ce961a58a48e91737a868b11",
+    "title": "POV Use-case - Genie",
+    "description": "Genie Space for Sales Wide View POV analysis - Proof of Value demonstration",
+    "warehouse_id": "2b6f29859d604d29",
+    "created_at": "2024-02-01T09:00:00Z",
+    "updated_at": "2024-03-04T16:45:00Z",
+    "created_by": "sales.engineer@databricks.com",
+    "permissions": {
+      "read": ["pov-team", "sales-engineers"],
+      "write": ["sales-engineers"],
+      "admin": ["sales.engineer@databricks.com"]
+    },
+    "text_instructions": "This is a POV demonstration space. Focus on showing the capabilities of natural language queries. Emphasize ease of use and quick insights.",
+    "sample_questions": [
+      "What is the total revenue for Q4 2023?",
+      "Show customer acquisition trends",
+      "Compare sales performance across regions",
+      "What products are trending upward?"
+    ],
+    "has_instructions": true,
+    "table_count": 3,
+    "tables": [
+      {
+        "identifier": "pov_demo.bronze.sales_data",
+        "description": "Raw sales transaction data",
+        "row_count": 54320,
+        "size_bytes": 10485760,
+        "last_updated": "2024-03-04T12:00:00Z"
+      },
+      {
+        "identifier": "pov_demo.silver.customer_metrics",
+        "description": "Aggregated customer metrics",
+        "row_count": 8745,
+        "size_bytes": 3145728,
+        "last_updated": "2024-03-04T12:00:00Z"
+      },
+      {
+        "identifier": "pov_demo.gold.sales_summary",
+        "description": "Executive sales dashboard data",
+        "row_count": 365,
+        "size_bytes": 131072,
+        "last_updated": "2024-03-04T12:00:00Z"
+      }
+    ],
+    "usage_metrics": {
+      "total_queries": 423,
+      "unique_users": 12,
+      "avg_queries_per_day": 8,
+      "last_accessed": "2024-03-05T10:15:00Z",
+      "most_active_user": "demo.user@company.com",
+      "avg_response_time_ms": 287
+    },
+    "tags": ["pov", "demo", "sales", "quick-start"],
+    "category": "Demo"
+  },
+  {
+    "space_id": "01f0f23ea57f1254b88479b429e6d774",
+    "title": "FinServ Compliance Demo",
+    "description": "Regulatory compliance analysis for high-risk account monitoring in financial services",
+    "warehouse_id": "2b6f29859d604d29",
+    "created_at": "2024-01-20T11:00:00Z",
+    "updated_at": "2024-03-03T09:30:00Z",
+    "created_by": "compliance.lead@finserv.com",
+    "permissions": {
+      "read": ["compliance-team", "risk-analysts", "auditors"],
+      "write": ["compliance-team"],
+      "admin": ["compliance.lead@finserv.com", "security.admin@finserv.com"]
+    },
+    "text_instructions": "Focus on AML (Anti-Money Laundering) patterns, unusual transaction detection, and regulatory reporting requirements. Always include risk scores and compliance flags in analysis. Ensure PII is properly masked in results.",
+    "sample_questions": [
+      "Show all high-risk transactions above $10,000 in the last 30 days",
+      "Identify accounts with sudden changes in transaction patterns",
+      "List customers requiring enhanced due diligence",
+      "What are the top risk indicators this month?",
+      "Generate SAR (Suspicious Activity Report) candidates"
+    ],
+    "has_instructions": true,
+    "table_count": 6,
+    "tables": [
+      {
+        "identifier": "finserv.compliance.transactions",
+        "description": "All financial transactions with risk scores",
+        "row_count": 8472951,
+        "size_bytes": 1073741824,
+        "last_updated": "2024-03-05T07:00:00Z"
+      },
+      {
+        "identifier": "finserv.compliance.accounts",
+        "description": "Customer account profiles with KYC data",
+        "row_count": 247891,
+        "size_bytes": 134217728,
+        "last_updated": "2024-03-04T00:00:00Z"
+      },
+      {
+        "identifier": "finserv.compliance.risk_scores",
+        "description": "Computed risk scores and indicators",
+        "row_count": 247891,
+        "size_bytes": 67108864,
+        "last_updated": "2024-03-05T08:00:00Z"
+      },
+      {
+        "identifier": "finserv.compliance.watchlists",
+        "description": "Sanctions and PEP watchlists",
+        "row_count": 45123,
+        "size_bytes": 5242880,
+        "last_updated": "2024-03-01T00:00:00Z"
+      },
+      {
+        "identifier": "finserv.compliance.alerts",
+        "description": "Generated compliance alerts",
+        "row_count": 12847,
+        "size_bytes": 4194304,
+        "last_updated": "2024-03-05T08:30:00Z"
+      },
+      {
+        "identifier": "finserv.compliance.sar_cases",
+        "description": "Suspicious activity report cases",
+        "row_count": 342,
+        "size_bytes": 524288,
+        "last_updated": "2024-03-05T08:30:00Z"
+      }
+    ],
+    "usage_metrics": {
+      "total_queries": 3421,
+      "unique_users": 28,
+      "avg_queries_per_day": 114,
+      "last_accessed": "2024-03-05T15:45:00Z",
+      "most_active_user": "risk.analyst3@finserv.com",
+      "avg_response_time_ms": 523
+    },
+    "tags": ["compliance", "risk", "aml", "regulatory", "financial", "critical"],
+    "category": "Compliance"
+  },
+  {
+    "space_id": "01f0f1bfdec31f25ae76e4766b9383ba",
+    "title": "Revenue Analytics Demo",
+    "description": "Executive revenue analytics and forecasting workspace",
+    "warehouse_id": "2b6f29859d604d29",
+    "created_at": "2024-02-10T14:00:00Z",
+    "updated_at": "2024-03-05T11:00:00Z",
+    "created_by": "analytics.director@company.com",
+    "permissions": {
+      "read": ["executives", "finance-team", "sales-leadership"],
+      "write": ["analytics-team"],
+      "admin": ["analytics.director@company.com"]
+    },
+    "text_instructions": "Provide executive-level insights with focus on revenue trends, forecasting, and performance against targets. Include YoY and QoQ comparisons by default.",
+    "sample_questions": [
+      "What is our revenue run rate for 2024?",
+      "Show revenue by product category with YoY growth",
+      "Forecast Q2 revenue based on current pipeline",
+      "Which segments are underperforming against target?",
+      "What is the customer lifetime value trend?"
+    ],
+    "has_instructions": true,
+    "table_count": 5,
+    "tables": [
+      {
+        "identifier": "analytics.gold.revenue_facts",
+        "description": "Aggregated revenue metrics",
+        "row_count": 18420,
+        "size_bytes": 8388608,
+        "last_updated": "2024-03-05T06:00:00Z"
+      },
+      {
+        "identifier": "analytics.gold.sales_pipeline",
+        "description": "Current sales pipeline and opportunities",
+        "row_count": 3421,
+        "size_bytes": 2097152,
+        "last_updated": "2024-03-05T10:00:00Z"
+      },
+      {
+        "identifier": "analytics.gold.customer_segments",
+        "description": "Customer segmentation and CLV",
+        "row_count": 8745,
+        "size_bytes": 4194304,
+        "last_updated": "2024-03-04T00:00:00Z"
+      },
+      {
+        "identifier": "analytics.gold.product_performance",
+        "description": "Product revenue and margin analysis",
+        "row_count": 542,
+        "size_bytes": 524288,
+        "last_updated": "2024-03-05T00:00:00Z"
+      },
+      {
+        "identifier": "analytics.gold.forecast_models",
+        "description": "ML-driven revenue forecasts",
+        "row_count": 120,
+        "size_bytes": 131072,
+        "last_updated": "2024-03-05T08:00:00Z"
+      }
+    ],
+    "usage_metrics": {
+      "total_queries": 892,
+      "unique_users": 15,
+      "avg_queries_per_day": 30,
+      "last_accessed": "2024-03-05T14:30:00Z",
+      "most_active_user": "cfo@company.com",
+      "avg_response_time_ms": 412
+    },
+    "tags": ["revenue", "executive", "forecasting", "financial-planning"],
+    "category": "Executive Analytics"
+  },
+  {
+    "space_id": "01f098b00bed1d2f915c88336bf5c0e7",
+    "title": "Marketing Campaign Analytics",
+    "description": "Marketing campaign performance and attribution analysis",
+    "warehouse_id": "2b6f29859d604d29",
+    "created_at": "2024-02-25T10:00:00Z",
+    "updated_at": "2024-03-05T13:00:00Z",
+    "created_by": "marketing.analyst@company.com",
+    "permissions": {
+      "read": ["marketing-team", "sales-team"],
+      "write": ["marketing-analysts"],
+      "admin": ["marketing.analyst@company.com"]
+    },
+    "text_instructions": null,
+    "sample_questions": [
+      "What is the ROI of our Q1 email campaigns?",
+      "Show conversion rates by channel",
+      "Which campaigns drove the most MQLs?"
+    ],
+    "has_instructions": false,
+    "table_count": 3,
+    "tables": [
+      {
+        "identifier": "marketing.processed.campaigns",
+        "description": "Campaign metadata and settings",
+        "row_count": 342,
+        "size_bytes": 262144,
+        "last_updated": "2024-03-05T00:00:00Z"
+      },
+      {
+        "identifier": "marketing.processed.interactions",
+        "description": "Customer interaction events",
+        "row_count": 584729,
+        "size_bytes": 134217728,
+        "last_updated": "2024-03-05T12:00:00Z"
+      },
+      {
+        "identifier": "marketing.processed.attribution",
+        "description": "Multi-touch attribution model results",
+        "row_count": 24531,
+        "size_bytes": 8388608,
+        "last_updated": "2024-03-05T06:00:00Z"
+      }
+    ],
+    "usage_metrics": {
+      "total_queries": 234,
+      "unique_users": 8,
+      "avg_queries_per_day": 12,
+      "last_accessed": "2024-03-05T13:45:00Z",
+      "most_active_user": "campaign.manager@company.com",
+      "avg_response_time_ms": 298
+    },
+    "tags": ["marketing", "campaigns", "attribution"],
+    "category": "Marketing"
+  },
+  {
+    "space_id": "01f031b6445414dabfa8acfebe9f598f",
+    "title": "Supply Chain Optimization",
+    "description": "End-to-end supply chain visibility and optimization analytics",
+    "warehouse_id": "ca43e87568a0b22e",
+    "created_at": "2024-03-01T08:00:00Z",
+    "updated_at": "2024-03-05T16:00:00Z",
+    "created_by": "supply.chain@company.com",
+    "permissions": {
+      "read": ["operations-team", "logistics-team"],
+      "write": ["supply-chain-analysts"],
+      "admin": ["supply.chain@company.com"]
+    },
+    "text_instructions": "Focus on inventory optimization, lead time analysis, and supplier performance. Consider seasonal variations and supply chain disruptions in analysis.",
+    "sample_questions": [
+      "What items are at risk of stockout in the next 2 weeks?",
+      "Show supplier performance metrics for Q1",
+      "Calculate optimal reorder points for top SKUs",
+      "What is the average lead time by supplier region?",
+      "Identify bottlenecks in the fulfillment process"
+    ],
+    "has_instructions": true,
+    "table_count": 7,
+    "tables": [
+      {
+        "identifier": "supply_chain.gold.inventory",
+        "description": "Current inventory levels and movements",
+        "row_count": 45821,
+        "size_bytes": 16777216,
+        "last_updated": "2024-03-05T15:00:00Z"
+      },
+      {
+        "identifier": "supply_chain.gold.suppliers",
+        "description": "Supplier profiles and performance",
+        "row_count": 342,
+        "size_bytes": 524288,
+        "last_updated": "2024-03-04T00:00:00Z"
+      },
+      {
+        "identifier": "supply_chain.gold.purchase_orders",
+        "description": "Purchase order history and status",
+        "row_count": 28473,
+        "size_bytes": 8388608,
+        "last_updated": "2024-03-05T14:00:00Z"
+      },
+      {
+        "identifier": "supply_chain.gold.shipments",
+        "description": "Inbound and outbound shipments",
+        "row_count": 94721,
+        "size_bytes": 33554432,
+        "last_updated": "2024-03-05T15:30:00Z"
+      },
+      {
+        "identifier": "supply_chain.gold.demand_forecast",
+        "description": "Demand forecasting models",
+        "row_count": 4521,
+        "size_bytes": 2097152,
+        "last_updated": "2024-03-05T08:00:00Z"
+      },
+      {
+        "identifier": "supply_chain.gold.warehouses",
+        "description": "Warehouse locations and capacity",
+        "row_count": 28,
+        "size_bytes": 32768,
+        "last_updated": "2024-03-01T00:00:00Z"
+      },
+      {
+        "identifier": "supply_chain.gold.logistics_costs",
+        "description": "Transportation and storage costs",
+        "row_count": 12847,
+        "size_bytes": 4194304,
+        "last_updated": "2024-03-05T00:00:00Z"
+      }
+    ],
+    "usage_metrics": {
+      "total_queries": 1832,
+      "unique_users": 34,
+      "avg_queries_per_day": 61,
+      "last_accessed": "2024-03-05T16:15:00Z",
+      "most_active_user": "logistics.manager@company.com",
+      "avg_response_time_ms": 445
+    },
+    "tags": ["supply-chain", "logistics", "inventory", "operations", "optimization"],
+    "category": "Operations"
+  }
+]

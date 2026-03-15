@@ -1,0 +1,9 @@
+{
+  "connector_type": "databricks-genie-spaces-v2",
+  "connection_name": "Databricks Genie Spaces - Wide World Importers",
+  "connection_qn": "default/databricks-genie-spaces-v2/1772758406",
+  "connection_guid": "e88260ec-aebe-44c6-bdd4-e53a645e81d6",
+  "created_at": "2026-03-05T19:53:31.985171",
+  "metadata_set_name": "Genie Spaces Details",
+  "note": "POC setup - throwaway code"
+}

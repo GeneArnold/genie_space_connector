@@ -1,0 +1,86 @@
+[
+  {
+    "space_info": {
+      "space_id": "01f10ea33fc010dcb2dc604b75ac4336",
+      "title": "Wide World Importers - Processed Gold",
+      "warehouse_id": "2b6f29859d604d29",
+      "qualified_name": "genie-spaces/01f10ea33fc010dcb2dc604b75ac4336"
+    },
+    "upstream_tables": [],
+    "table_descriptions": {},
+    "joins": [],
+    "transformations": [],
+    "computed_fields": [],
+    "lineage_graph": {}
+  },
+  {
+    "space_info": {
+      "space_id": "01f0f305ce961a58a48e91737a868b11",
+      "title": "POV Use-case - Genie",
+      "warehouse_id": "2b6f29859d604d29",
+      "qualified_name": "genie-spaces/01f0f305ce961a58a48e91737a868b11"
+    },
+    "upstream_tables": [],
+    "table_descriptions": {},
+    "joins": [],
+    "transformations": [],
+    "computed_fields": [],
+    "lineage_graph": {}
+  },
+  {
+    "space_info": {
+      "space_id": "01f0f23ea57f1254b88479b429e6d774",
+      "title": "FinServ Compliance Demo",
+      "warehouse_id": "2b6f29859d604d29",
+      "qualified_name": "genie-spaces/01f0f23ea57f1254b88479b429e6d774"
+    },
+    "upstream_tables": [],
+    "table_descriptions": {},
+    "joins": [],
+    "transformations": [],
+    "computed_fields": [],
+    "lineage_graph": {}
+  },
+  {
+    "space_info": {
+      "space_id": "01f0f1bfdec31f25ae76e4766b9383ba",
+      "title": "Revenue Analytics Demo",
+      "warehouse_id": "2b6f29859d604d29",
+      "qualified_name": "genie-spaces/01f0f1bfdec31f25ae76e4766b9383ba"
+    },
+    "upstream_tables": [],
+    "table_descriptions": {},
+    "joins": [],
+    "transformations": [],
+    "computed_fields": [],
+    "lineage_graph": {}
+  },
+  {
+    "space_info": {
+      "space_id": "01f098b00bed1d2f915c88336bf5c0e7",
+      "title": "New Space",
+      "warehouse_id": "2b6f29859d604d29",
+      "qualified_name": "genie-spaces/01f098b00bed1d2f915c88336bf5c0e7"
+    },
+    "upstream_tables": [],
+    "table_descriptions": {},
+    "joins": [],
+    "transformations": [],
+    "computed_fields": [],
+    "lineage_graph": {}
+  },
+  {
+    "space_info": {
+      "space_id": "01f031b6445414dabfa8acfebe9f598f",
+      "title": "New Space",
+      "warehouse_id": "ca43e87568a0b22e",
+      "qualified_name": "genie-spaces/01f031b6445414dabfa8acfebe9f598f"
+    },
+    "upstream_tables": [],
+    "table_descriptions": {},
+    "joins": [],
+    "transformations": [],
+    "computed_fields": [],
+    "lineage_graph": {}
+  }
+]

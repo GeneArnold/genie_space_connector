@@ -1,0 +1,18 @@
+{
+  "metadata_set_name": "wxhCKhKo5xPLjA34yWRKDE",
+  "metadata_set_display_name": "Genie Spaces Details v2",
+  "connection_qn": "default/databricks-genie-spaces-v2/1772758406",
+  "simple_mapping": {
+    "spaceId": "f7nwUE16S47AXOeNKZDgut",
+    "warehouseId": "aM2iBqlHRIproF8Uo5Og1G",
+    "tableCount": "o76wIluGwaqb8bYTPizOWq",
+    "tables": "FyFiNrV4z6olST9Oi2tsUs",
+    "hasInstructions": "kXkShQjSlj8yHfPuJJSevr",
+    "category": "ZyVCy1cW1a5HG4zMY9tVPr",
+    "createdBy": "kvAqQ9D3T0aBnCTmVLhLaa",
+    "totalQueries": "nz4Pb0SODJWzVovsGIuteL",
+    "uniqueUsers": "Wn1pkmAcPegoaDCvxzTISh",
+    "lastAccessed": "OXastZ8CNnnFhGPdXElv3g",
+    "avgResponseTime": "loLqvrdDMJnceCvJvVhdo3"
+  }
+}

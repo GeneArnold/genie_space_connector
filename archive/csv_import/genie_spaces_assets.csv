@@ -1,0 +1,109 @@
+typeName,name,qualifiedName,connectionQualifiedName,connectorName,subType,userDescription,readme,customMetadata.Genie Spaces Details.spaceId,customMetadata.Genie Spaces Details.warehouseId,customMetadata.Genie Spaces Details.category,customMetadata.Genie Spaces Details.tableCount,customMetadata.Genie Spaces Details.tables,customMetadata.Genie Spaces Details.hasInstructions,customMetadata.Genie Spaces Details.createdBy,customMetadata.Genie Spaces Details.totalQueries,customMetadata.Genie Spaces Details.uniqueUsers,customMetadata.Genie Spaces Details.lastAccessed,customMetadata.Genie Spaces Details.avgResponseTime
+CustomEntity,Wide World Importers - Processed Gold,default/databricks-genie-spaces/1772737488371/01f10ea33fc010dcb2dc604b75ac4336,default/databricks-genie-spaces/1772737488371,databricks-genie-spaces,Genie Space,Comprehensive analytics workspace for Wide World Importers processed gold layer data,"# Wide World Importers - Processed Gold
+
+## Overview
+Comprehensive analytics workspace for Wide World Importers processed gold layer data
+
+**Space ID:** 01f10ea33fc010dcb2dc604b75ac4336
+**Warehouse:** 2b6f29859d604d29
+**Category:** Business Analytics
+
+## Data Sources (4 tables)
+{'identifier': 'wide_world_importers.processed_gold.dim_customer', 'description': 'Customer dimension table with complete customer profiles', 'row_count': 15420, 'size_bytes': 5242880, 'last_updated': '2024-03-05T00:00:00Z'}, {'identifier': 'wide_world_importers.processed_gold.dim_employee', 'description': 'Employee dimension including sales representatives', 'row_count': 287, 'size_bytes': 163840, 'last_updated': '2024-03-04T00:00:00Z'}, {'identifier': 'wide_world_importers.processed_gold.dim_stockitem', 'description': 'Product catalog with pricing and inventory details', 'row_count': 4521, 'size_bytes': 2097152, 'last_updated': '2024-03-05T00:00:00Z'}, {'identifier': 'wide_world_importers.processed_gold.fact_orders', 'description': 'Order transactions fact table', 'row_count': 2847193, 'size_bytes': 268435456, 'last_updated': '2024-03-05T06:00:00Z'}
+
+## Usage Metrics
+- Total Queries: 1543
+- Unique Users: 47
+- Avg Response Time: 342ms
+- Last Accessed: 2024-03-05T15:30:00Z
+",01f10ea33fc010dcb2dc604b75ac4336,2b6f29859d604d29,Business Analytics,4,"<ul><li>{'identifier': 'wide_world_importers.processed_gold.dim_customer', 'description': 'Customer dimension table with complete customer profiles', 'row_count': 15420, 'size_bytes': 5242880, 'last_updated': '2024-03-05T00:00:00Z'}</li><li>{'identifier': 'wide_world_importers.processed_gold.dim_employee', 'description': 'Employee dimension including sales representatives', 'row_count': 287, 'size_bytes': 163840, 'last_updated': '2024-03-04T00:00:00Z'}</li><li>{'identifier': 'wide_world_importers.processed_gold.dim_stockitem', 'description': 'Product catalog with pricing and inventory details', 'row_count': 4521, 'size_bytes': 2097152, 'last_updated': '2024-03-05T00:00:00Z'}</li><li>{'identifier': 'wide_world_importers.processed_gold.fact_orders', 'description': 'Order transactions fact table', 'row_count': 2847193, 'size_bytes': 268435456, 'last_updated': '2024-03-05T06:00:00Z'}</li></ul>",True,data.engineer@wideworldimporters.com,1543,47,2024-03-05T15:30:00Z,342
+CustomEntity,POV Use-case - Genie,default/databricks-genie-spaces/1772737488371/01f0f305ce961a58a48e91737a868b11,default/databricks-genie-spaces/1772737488371,databricks-genie-spaces,Genie Space,Genie Space for Sales Wide View POV analysis - Proof of Value demonstration,"# POV Use-case - Genie
+
+## Overview
+Genie Space for Sales Wide View POV analysis - Proof of Value demonstration
+
+**Space ID:** 01f0f305ce961a58a48e91737a868b11
+**Warehouse:** 2b6f29859d604d29
+**Category:** Demo
+
+## Data Sources (3 tables)
+{'identifier': 'pov_demo.bronze.sales_data', 'description': 'Raw sales transaction data', 'row_count': 54320, 'size_bytes': 10485760, 'last_updated': '2024-03-04T12:00:00Z'}, {'identifier': 'pov_demo.silver.customer_metrics', 'description': 'Aggregated customer metrics', 'row_count': 8745, 'size_bytes': 3145728, 'last_updated': '2024-03-04T12:00:00Z'}, {'identifier': 'pov_demo.gold.sales_summary', 'description': 'Executive sales dashboard data', 'row_count': 365, 'size_bytes': 131072, 'last_updated': '2024-03-04T12:00:00Z'}
+
+## Usage Metrics
+- Total Queries: 423
+- Unique Users: 12
+- Avg Response Time: 287ms
+- Last Accessed: 2024-03-05T10:15:00Z
+",01f0f305ce961a58a48e91737a868b11,2b6f29859d604d29,Demo,3,"<ul><li>{'identifier': 'pov_demo.bronze.sales_data', 'description': 'Raw sales transaction data', 'row_count': 54320, 'size_bytes': 10485760, 'last_updated': '2024-03-04T12:00:00Z'}</li><li>{'identifier': 'pov_demo.silver.customer_metrics', 'description': 'Aggregated customer metrics', 'row_count': 8745, 'size_bytes': 3145728, 'last_updated': '2024-03-04T12:00:00Z'}</li><li>{'identifier': 'pov_demo.gold.sales_summary', 'description': 'Executive sales dashboard data', 'row_count': 365, 'size_bytes': 131072, 'last_updated': '2024-03-04T12:00:00Z'}</li></ul>",True,sales.engineer@databricks.com,423,12,2024-03-05T10:15:00Z,287
+CustomEntity,FinServ Compliance Demo,default/databricks-genie-spaces/1772737488371/01f0f23ea57f1254b88479b429e6d774,default/databricks-genie-spaces/1772737488371,databricks-genie-spaces,Genie Space,Regulatory compliance analysis for high-risk account monitoring in financial services,"# FinServ Compliance Demo
+
+## Overview
+Regulatory compliance analysis for high-risk account monitoring in financial services
+
+**Space ID:** 01f0f23ea57f1254b88479b429e6d774
+**Warehouse:** 2b6f29859d604d29
+**Category:** Compliance
+
+## Data Sources (6 tables)
+{'identifier': 'finserv.compliance.transactions', 'description': 'All financial transactions with risk scores', 'row_count': 8472951, 'size_bytes': 1073741824, 'last_updated': '2024-03-05T07:00:00Z'}, {'identifier': 'finserv.compliance.accounts', 'description': 'Customer account profiles with KYC data', 'row_count': 247891, 'size_bytes': 134217728, 'last_updated': '2024-03-04T00:00:00Z'}, {'identifier': 'finserv.compliance.risk_scores', 'description': 'Computed risk scores and indicators', 'row_count': 247891, 'size_bytes': 67108864, 'last_updated': '2024-03-05T08:00:00Z'}, {'identifier': 'finserv.compliance.watchlists', 'description': 'Sanctions and PEP watchlists', 'row_count': 45123, 'size_bytes': 5242880, 'last_updated': '2024-03-01T00:00:00Z'}, {'identifier': 'finserv.compliance.alerts', 'description': 'Generated compliance alerts', 'row_count': 12847, 'size_bytes': 4194304, 'last_updated': '2024-03-05T08:30:00Z'}...
+
+## Usage Metrics
+- Total Queries: 3421
+- Unique Users: 28
+- Avg Response Time: 523ms
+- Last Accessed: 2024-03-05T15:45:00Z
+",01f0f23ea57f1254b88479b429e6d774,2b6f29859d604d29,Compliance,6,"<ul><li>{'identifier': 'finserv.compliance.transactions', 'description': 'All financial transactions with risk scores', 'row_count': 8472951, 'size_bytes': 1073741824, 'last_updated': '2024-03-05T07:00:00Z'}</li><li>{'identifier': 'finserv.compliance.accounts', 'description': 'Customer account profiles with KYC data', 'row_count': 247891, 'size_bytes': 134217728, 'last_updated': '2024-03-04T00:00:00Z'}</li><li>{'identifier': 'finserv.compliance.risk_scores', 'description': 'Computed risk scores and indicators', 'row_count': 247891, 'size_bytes': 67108864, 'last_updated': '2024-03-05T08:00:00Z'}</li><li>{'identifier': 'finserv.compliance.watchlists', 'description': 'Sanctions and PEP watchlists', 'row_count': 45123, 'size_bytes': 5242880, 'last_updated': '2024-03-01T00:00:00Z'}</li><li>{'identifier': 'finserv.compliance.alerts', 'description': 'Generated compliance alerts', 'row_count': 12847, 'size_bytes': 4194304, 'last_updated': '2024-03-05T08:30:00Z'}</li><li>{'identifier': 'finserv.compliance.sar_cases', 'description': 'Suspicious activity report cases', 'row_count': 342, 'size_bytes': 524288, 'last_updated': '2024-03-05T08:30:00Z'}</li></ul>",True,compliance.lead@finserv.com,3421,28,2024-03-05T15:45:00Z,523
+CustomEntity,Revenue Analytics Demo,default/databricks-genie-spaces/1772737488371/01f0f1bfdec31f25ae76e4766b9383ba,default/databricks-genie-spaces/1772737488371,databricks-genie-spaces,Genie Space,Executive revenue analytics and forecasting workspace,"# Revenue Analytics Demo
+
+## Overview
+Executive revenue analytics and forecasting workspace
+
+**Space ID:** 01f0f1bfdec31f25ae76e4766b9383ba
+**Warehouse:** 2b6f29859d604d29
+**Category:** Executive Analytics
+
+## Data Sources (5 tables)
+{'identifier': 'analytics.gold.revenue_facts', 'description': 'Aggregated revenue metrics', 'row_count': 18420, 'size_bytes': 8388608, 'last_updated': '2024-03-05T06:00:00Z'}, {'identifier': 'analytics.gold.sales_pipeline', 'description': 'Current sales pipeline and opportunities', 'row_count': 3421, 'size_bytes': 2097152, 'last_updated': '2024-03-05T10:00:00Z'}, {'identifier': 'analytics.gold.customer_segments', 'description': 'Customer segmentation and CLV', 'row_count': 8745, 'size_bytes': 4194304, 'last_updated': '2024-03-04T00:00:00Z'}, {'identifier': 'analytics.gold.product_performance', 'description': 'Product revenue and margin analysis', 'row_count': 542, 'size_bytes': 524288, 'last_updated': '2024-03-05T00:00:00Z'}, {'identifier': 'analytics.gold.forecast_models', 'description': 'ML-driven revenue forecasts', 'row_count': 120, 'size_bytes': 131072, 'last_updated': '2024-03-05T08:00:00Z'}
+
+## Usage Metrics
+- Total Queries: 892
+- Unique Users: 15
+- Avg Response Time: 412ms
+- Last Accessed: 2024-03-05T14:30:00Z
+",01f0f1bfdec31f25ae76e4766b9383ba,2b6f29859d604d29,Executive Analytics,5,"<ul><li>{'identifier': 'analytics.gold.revenue_facts', 'description': 'Aggregated revenue metrics', 'row_count': 18420, 'size_bytes': 8388608, 'last_updated': '2024-03-05T06:00:00Z'}</li><li>{'identifier': 'analytics.gold.sales_pipeline', 'description': 'Current sales pipeline and opportunities', 'row_count': 3421, 'size_bytes': 2097152, 'last_updated': '2024-03-05T10:00:00Z'}</li><li>{'identifier': 'analytics.gold.customer_segments', 'description': 'Customer segmentation and CLV', 'row_count': 8745, 'size_bytes': 4194304, 'last_updated': '2024-03-04T00:00:00Z'}</li><li>{'identifier': 'analytics.gold.product_performance', 'description': 'Product revenue and margin analysis', 'row_count': 542, 'size_bytes': 524288, 'last_updated': '2024-03-05T00:00:00Z'}</li><li>{'identifier': 'analytics.gold.forecast_models', 'description': 'ML-driven revenue forecasts', 'row_count': 120, 'size_bytes': 131072, 'last_updated': '2024-03-05T08:00:00Z'}</li></ul>",True,analytics.director@company.com,892,15,2024-03-05T14:30:00Z,412
+CustomEntity,Marketing Campaign Analytics,default/databricks-genie-spaces/1772737488371/01f098b00bed1d2f915c88336bf5c0e7,default/databricks-genie-spaces/1772737488371,databricks-genie-spaces,Genie Space,Marketing campaign performance and attribution analysis,"# Marketing Campaign Analytics
+
+## Overview
+Marketing campaign performance and attribution analysis
+
+**Space ID:** 01f098b00bed1d2f915c88336bf5c0e7
+**Warehouse:** 2b6f29859d604d29
+**Category:** Marketing
+
+## Data Sources (3 tables)
+{'identifier': 'marketing.processed.campaigns', 'description': 'Campaign metadata and settings', 'row_count': 342, 'size_bytes': 262144, 'last_updated': '2024-03-05T00:00:00Z'}, {'identifier': 'marketing.processed.interactions', 'description': 'Customer interaction events', 'row_count': 584729, 'size_bytes': 134217728, 'last_updated': '2024-03-05T12:00:00Z'}, {'identifier': 'marketing.processed.attribution', 'description': 'Multi-touch attribution model results', 'row_count': 24531, 'size_bytes': 8388608, 'last_updated': '2024-03-05T06:00:00Z'}
+
+## Usage Metrics
+- Total Queries: 234
+- Unique Users: 8
+- Avg Response Time: 298ms
+- Last Accessed: 2024-03-05T13:45:00Z
+",01f098b00bed1d2f915c88336bf5c0e7,2b6f29859d604d29,Marketing,3,"<ul><li>{'identifier': 'marketing.processed.campaigns', 'description': 'Campaign metadata and settings', 'row_count': 342, 'size_bytes': 262144, 'last_updated': '2024-03-05T00:00:00Z'}</li><li>{'identifier': 'marketing.processed.interactions', 'description': 'Customer interaction events', 'row_count': 584729, 'size_bytes': 134217728, 'last_updated': '2024-03-05T12:00:00Z'}</li><li>{'identifier': 'marketing.processed.attribution', 'description': 'Multi-touch attribution model results', 'row_count': 24531, 'size_bytes': 8388608, 'last_updated': '2024-03-05T06:00:00Z'}</li></ul>",False,marketing.analyst@company.com,234,8,2024-03-05T13:45:00Z,298
+CustomEntity,Supply Chain Optimization,default/databricks-genie-spaces/1772737488371/01f031b6445414dabfa8acfebe9f598f,default/databricks-genie-spaces/1772737488371,databricks-genie-spaces,Genie Space,End-to-end supply chain visibility and optimization analytics,"# Supply Chain Optimization
+
+## Overview
+End-to-end supply chain visibility and optimization analytics
+
+**Space ID:** 01f031b6445414dabfa8acfebe9f598f
+**Warehouse:** ca43e87568a0b22e
+**Category:** Operations
+
+## Data Sources (7 tables)
+{'identifier': 'supply_chain.gold.inventory', 'description': 'Current inventory levels and movements', 'row_count': 45821, 'size_bytes': 16777216, 'last_updated': '2024-03-05T15:00:00Z'}, {'identifier': 'supply_chain.gold.suppliers', 'description': 'Supplier profiles and performance', 'row_count': 342, 'size_bytes': 524288, 'last_updated': '2024-03-04T00:00:00Z'}, {'identifier': 'supply_chain.gold.purchase_orders', 'description': 'Purchase order history and status', 'row_count': 28473, 'size_bytes': 8388608, 'last_updated': '2024-03-05T14:00:00Z'}, {'identifier': 'supply_chain.gold.shipments', 'description': 'Inbound and outbound shipments', 'row_count': 94721, 'size_bytes': 33554432, 'last_updated': '2024-03-05T15:30:00Z'}, {'identifier': 'supply_chain.gold.demand_forecast', 'description': 'Demand forecasting models', 'row_count': 4521, 'size_bytes': 2097152, 'last_updated': '2024-03-05T08:00:00Z'}...
+
+## Usage Metrics
+- Total Queries: 1832
+- Unique Users: 34
+- Avg Response Time: 445ms
+- Last Accessed: 2024-03-05T16:15:00Z
+",01f031b6445414dabfa8acfebe9f598f,ca43e87568a0b22e,Operations,7,"<ul><li>{'identifier': 'supply_chain.gold.inventory', 'description': 'Current inventory levels and movements', 'row_count': 45821, 'size_bytes': 16777216, 'last_updated': '2024-03-05T15:00:00Z'}</li><li>{'identifier': 'supply_chain.gold.suppliers', 'description': 'Supplier profiles and performance', 'row_count': 342, 'size_bytes': 524288, 'last_updated': '2024-03-04T00:00:00Z'}</li><li>{'identifier': 'supply_chain.gold.purchase_orders', 'description': 'Purchase order history and status', 'row_count': 28473, 'size_bytes': 8388608, 'last_updated': '2024-03-05T14:00:00Z'}</li><li>{'identifier': 'supply_chain.gold.shipments', 'description': 'Inbound and outbound shipments', 'row_count': 94721, 'size_bytes': 33554432, 'last_updated': '2024-03-05T15:30:00Z'}</li><li>{'identifier': 'supply_chain.gold.demand_forecast', 'description': 'Demand forecasting models', 'row_count': 4521, 'size_bytes': 2097152, 'last_updated': '2024-03-05T08:00:00Z'}</li><li>{'identifier': 'supply_chain.gold.warehouses', 'description': 'Warehouse locations and capacity', 'row_count': 28, 'size_bytes': 32768, 'last_updated': '2024-03-01T00:00:00Z'}</li><li>{'identifier': 'supply_chain.gold.logistics_costs', 'description': 'Transportation and storage costs', 'row_count': 12847, 'size_bytes': 4194304, 'last_updated': '2024-03-05T00:00:00Z'}</li></ul>",True,supply.chain@company.com,1832,34,2024-03-05T16:15:00Z,445

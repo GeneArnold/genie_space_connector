@@ -1,0 +1,43 @@
+{
+  "type_name": "CustomEntity",
+  "attributes": "qualified_name='default/genie-spaces/1772227846/FinServ Compliance Demo' user_def_relationship_to=None user_def_relationship_from=None meanings=None name='FinServ Compliance Demo' display_name=None description=None user_description='\ud83d\udcca Databricks Genie Space\\n\\nSpace ID: 01f0f23ea57f1254b88479b429e6d774\\nWarehouse: 2b6f29859d604d29\\nTables Used: 0\\n\\nView in Databricks: https://dbc-8d941db8-48cd.cloud.databricks.com/genie/spaces/01f0f23ea57f1254b88479b429e6d774' tenant_id=None certificate_status=<CertificateStatus.VERIFIED: 'VERIFIED'> certificate_status_message=None certificate_updated_by='service-account-apikey-ef0130c8-6ed5-4918-bed5-5e6f57652316' certificate_updated_at=datetime.datetime(2026, 2, 27, 21, 36, 52, 363000, tzinfo=datetime.timezone.utc) announcement_title=None announcement_message=None announcement_type=None announcement_updated_at=None announcement_updated_by=None owner_users=set() owner_groups=set() admin_users=set() admin_groups=set() viewer_users=set() viewer_groups=set() connector_name='genie-spaces' connection_name=None connection_qualified_name='default/genie-spaces/1772227846' has_lineage=False is_discoverable=True is_editable=True sub_type=None view_score=1.17549435e-38 popularity_score=1.17549435e-38 source_owners=None source_created_by=None source_created_at=None source_updated_at=None source_updated_by=None source_url=None source_embed_url=None last_sync_workflow_name=None last_sync_run_at=None last_sync_run=None admin_roles=set() source_read_count=None source_read_user_count=None source_last_read_at=None last_row_changed_at=None source_total_cost=None source_cost_unit=None source_read_query_cost=None source_read_recent_user_list=set() source_read_recent_user_record_list=[] source_read_top_user_list=set() source_read_top_user_record_list=[] source_read_popular_query_record_list=[] source_read_expensive_query_record_list=[] source_read_slow_query_record_list=[] source_query_compute_cost_list=set() source_query_compute_cost_record_list=[] dbt_qualified_name=None asset_dbt_workflow_last_updated=None asset_dbt_alias=None asset_dbt_meta=None asset_dbt_unique_id=None asset_dbt_account_name=None asset_dbt_project_name=None asset_dbt_package_name=None asset_dbt_job_name=None asset_dbt_job_schedule=None asset_dbt_job_status=None asset_dbt_test_status=None asset_dbt_job_schedule_cron_humanized=None asset_dbt_job_last_run=None asset_dbt_job_last_run_url=None asset_dbt_job_last_run_created_at=None asset_dbt_job_last_run_updated_at=None asset_dbt_job_last_run_dequed_at=None asset_dbt_job_last_run_started_at=None asset_dbt_job_last_run_total_duration=None asset_dbt_job_last_run_total_duration_humanized=None asset_dbt_job_last_run_queued_duration=None asset_dbt_job_last_run_queued_duration_humanized=None asset_dbt_job_last_run_run_duration=None asset_dbt_job_last_run_run_duration_humanized=None asset_dbt_job_last_run_git_branch=None asset_dbt_job_last_run_git_sha=None asset_dbt_job_last_run_status_message=None asset_dbt_job_last_run_owner_thread_id=None asset_dbt_job_last_run_executed_by_thread_id=None asset_dbt_job_last_run_artifacts_saved=None asset_dbt_job_last_run_artifact_s3_path=None asset_dbt_job_last_run_has_docs_generated=None asset_dbt_job_last_run_has_sources_generated=None asset_dbt_job_last_run_notifications_sent=None asset_dbt_job_next_run=None asset_dbt_job_next_run_humanized=None asset_dbt_environment_name=None asset_dbt_environment_dbt_version=None asset_dbt_tags=set() asset_dbt_semantic_layer_proxy_url=None asset_dbt_source_freshness_criteria=None sample_data_url=None asset_tags=set() asset_mc_incident_names=set() asset_mc_incident_qualified_names=set() asset_mc_alert_qualified_names=set() asset_mc_monitor_names=set() asset_mc_monitor_qualified_names=set() asset_mc_monitor_statuses=set() asset_mc_monitor_types=set() asset_mc_monitor_schedule_types=set() asset_mc_incident_types=set() asset_mc_incident_sub_types=set() asset_mc_incident_severities=set() asset_mc_incident_priorities=set() asset_mc_incident_states=set() asset_mc_is_monitored=None asset_mc_last_sync_run_at=None starred_by=set() starred_details_list=[] starred_count=None asset_anomalo_d_q_status=None asset_anomalo_check_count=None asset_anomalo_failed_check_count=None asset_anomalo_check_statuses=None asset_anomalo_last_check_run_at=None asset_anomalo_applied_check_types=set() asset_anomalo_failed_check_types=set() asset_anomalo_source_url=None asset_soda_d_q_status=None asset_soda_check_count=None asset_soda_last_sync_run_at=None asset_soda_last_scan_at=None asset_soda_check_statuses=None asset_soda_source_url=None asset_icon=None is_partial=False is_a_i_generated=False asset_cover_image=None asset_theme_hex=None lexicographical_sort_order=None has_contract=False asset_policy_g_u_i_ds=set() asset_policies_count=None domain_g_u_i_ds=set() non_compliant_asset_policy_g_u_i_ds=set() application_qualified_name=None application_field_qualified_name=None schema_registry_subjects=None data_contract_latest_certified=None anomalo_checks=None output_port_data_products=None readme=None application_field=None data_contract_latest=None mc_monitors=None application=None files=None mc_incidents=None links=None metrics=None input_port_data_products=None soda_checks=None input_to_spark_jobs=None input_to_airflow_tasks=None input_to_processes=None model_implemented_attributes=None output_from_airflow_tasks=None output_from_spark_jobs=None model_implemented_entities=None output_from_processes=None custom_parent_entity=None custom_child_entities=None custom_related_to_entities=None custom_related_from_entities=None",
+  "business_attributes": {
+    "nTLJOfek3qpCsHpuEtucDI": {
+      "c38PoVlGTlAOfsGJIt63wd": "2b6f29859d604d29",
+      "dV10Fsqy7yslHyHdzgJnQF": true,
+      "Ha3TtFxyPaqNpD6m27ylLJ": "<ul><li>transactions</li><li>accounts</li><li>customers</li><li>risk_scores</li></ul>",
+      "ZEzMwGWo1VDJ7ecUvyZwcN": 4,
+      "KX63mpjT0Zo8ZuIeXSgOMK": "55555"
+    }
+  },
+  "created_by": "service-account-apikey-ef0130c8-6ed5-4918-bed5-5e6f57652316",
+  "create_time": 1772228212363,
+  "delete_handler": null,
+  "guid": "d242c102-8103-426b-b68e-8df8b1d905ff",
+  "is_incomplete": false,
+  "labels": [],
+  "relationship_attributes": {},
+  "status": "ACTIVE",
+  "updated_by": "gene.arnold",
+  "update_time": 1772745622075,
+  "version": 0,
+  "atlan_tags": [],
+  "classification_names": null,
+  "display_text": null,
+  "entity_status": null,
+  "relationship_guid": null,
+  "relationship_status": null,
+  "relationship_type": null,
+  "meaning_names": null,
+  "meanings": null,
+  "custom_attributes": null,
+  "scrubbed": null,
+  "pending_tasks": null,
+  "unique_attributes": null,
+  "append_relationship_attributes": null,
+  "remove_relationship_attributes": null,
+  "semantic": null,
+  "depth": null,
+  "immediate_upstream": null,
+  "immediate_downstream": null
+}

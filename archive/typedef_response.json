@@ -1,0 +1,782 @@
+{
+  "enumDefs": [],
+  "structDefs": [],
+  "classificationDefs": [],
+  "entityDefs": [],
+  "relationshipDefs": [],
+  "businessMetadataDefs": [
+    {
+      "category": "BUSINESS_METADATA",
+      "guid": "72d57031-6272-444b-809a-132aa901207f",
+      "createdBy": "service-account-apikey-c28b87f7-6b7c-4347-8505-cb143e5ae794",
+      "updatedBy": "service-account-atlan-argo",
+      "createTime": 1743023346691,
+      "updateTime": 1767832332828,
+      "version": 193,
+      "name": "HNU9pP8nqsy9HUgWHWyZAw",
+      "description": "Active Data Quality For The Enterprise",
+      "typeVersion": "1.0",
+      "options": {
+        "logoType": "image",
+        "imageId": "fc231907-75c6-446c-a73c-75b27c51e780"
+      },
+      "attributeDefs": [
+        {
+          "name": "kdfGnZpKi3hZ1GWXOJNSEQ",
+          "typeName": "string",
+          "isOptional": true,
+          "cardinality": "SINGLE",
+          "valuesMinCount": 0,
+          "valuesMaxCount": 1,
+          "isUnique": false,
+          "isIndexable": false,
+          "includeInNotification": false,
+          "skipScrubbing": false,
+          "description": "Correspondent Qualytics asset URL",
+          "searchWeight": -1,
+          "indexType": "STRING",
+          "options": {
+            "customApplicableEntityTypes": "[\"S3Object\",\"S3Bucket\",\"Table\",\"View\",\"Column\",\"Database\",\"Schema\"]",
+            "showInOverview": "true",
+            "isArchived": "false",
+            "allowSearch": "true",
+            "maxStrLength": "100000",
+            "allowFiltering": "false",
+            "applicableEntityTypes": "[\"Asset\"]",
+            "primitiveType": "url"
+          },
+          "displayName": "URL",
+          "isDefaultValueNull": false,
+          "indexTypeESConfig": {
+            "normalizer": "atlan_normalizer",
+            "ignore_above": 5120
+          },
+          "indexTypeESFields": {
+            "text": {
+              "analyzer": "atlan_text_analyzer",
+              "type": "text"
+            }
+          }
+        }
+      ],
+      "displayName": "Qualytics Test EV"
+    },
+    {
+      "category": "BUSINESS_METADATA",
+      "guid": "01f3a063-009e-4f5b-aa71-c311d1c7991e",
+      "createdBy": "gene.arnold",
+      "updatedBy": "service-account-atlan-argo",
+      "createTime": 1761848526747,
+      "updateTime": 1767832332906,
+      "version": 72,
+      "name": "hZFUaadzZ7lCUm1N7ecRjC",
+      "description": "",
+      "typeVersion": "1.0",
+      "options": {},
+      "attributeDefs": [
+        {
+          "name": "X58UugsWQfyjYGr7pdD2sg",
+          "typeName": "string",
+          "isOptional": true,
+          "cardinality": "SINGLE",
+          "valuesMinCount": 0,
+          "valuesMaxCount": 1,
+          "isUnique": false,
+          "isIndexable": true,
+          "includeInNotification": false,
+          "skipScrubbing": false,
+          "description": "",
+          "searchWeight": -1,
+          "indexType": "STRING",
+          "options": {
+            "applicableGlossaries": "[\"RIinqgO1TeUFKoYgHXDiv\",\"941M0b5LdTycbxIoQzfP3\",\"mSJb5VzfXdbLl0eKeGXqt\",\"UHJZw3TeFhmmvfv9EL1xB\",\"XIeRlK5JH0d150uiq2uHj\",\"1Zaszet0kOU22WNjy5lmJ\",\"jvhxYXAnxpM2HvBEKIMO7\",\"Y0z5MQdt45TcjcTLU7ovQ\",\"TrPIwQhpPfakno3CgcVxm\",\"8WyXGjYXyVimZhhlWNzin\",\"hyZf1FiIos9mMEtvVKDOV\",\"EUMZsbdFlSZh2KYFty4rj\",\"OnCl5S7sgqwvCwWvJijhp\",\"UJOeSxny7avoUTBlokekl\",\"swXmrLt5MDsyHOPN7on3j\",\"oHVSkp2KOMUV0VTiuQuuC\",\"oKquIDLGS1dIkbqq2qWGW\",\"qSA3AuSGteYSsVKqWgSk7\",\"p5NbmtvmBdNwSGmpWcbS8\",\"3lMuv8LvdUv7xOs8MTrOc\",\"RvzqkofkP6tDt3mI8eN4F\",\"zMJchYg1izP2L3yaIPLdB\",\"k1M9rrUHFgZqiGrtR9P4b\",\"oVnohvtWyBaswZxjPoJW8\",\"MpZ9NqyYIz1NfcQzWBNk2\",\"x76A1RqfHspjGDud2n9eV\",\"ADxWIbqeUo6EWCIVnzkiy\",\"V2txSSiItkQ0pa6wSutLq\",\"EDKmjHCb6vFJ8XaYSLlcC\",\"MdKI8BssImlWYSbRzTZeV\",\"morl1RHXcle4CBVp4nE9p\",\"J7NETeRLbGuEOne9OZWwQ\",\"U8KWzzzLRumEwqgCvfrcZ\",\"BqQJCz6rI0bLOUQr5nt7h\",\"HsHWYOqu9fWDgcQPg7WYH\",\"s2hHK7AMcn7h5KjVENjR4\"]",
+            "aiAssetsTypeList": "[]",
+            "assetTypesList": "[\"Table\",\"View\",\"TablePartition\",\"MaterialisedView\",\"Column\",\"SnowflakeStream\",\"Database\",\"Function\",\"SnowflakeDynamicTable\",\"SnowflakeStage\",\"Procedure\",\"Schema\",\"TableauDashboard\",\"TableauWorkbook\",\"TableauDatasource\",\"TableauProject\",\"TableauCalculatedField\",\"TableauDatasourceField\",\"TableauWorksheet\",\"TableauSite\",\"TableauDashboardField\",\"TableauWorksheetField\",\"SigmaWorkbook\",\"SigmaPage\",\"SigmaDataElement\",\"SigmaDataset\",\"SigmaDataElementField\",\"LookerDashboard\",\"LookerExplore\",\"LookerField\",\"LookerFolder\",\"LookerLook\",\"LookerModel\",\"LookerProject\",\"LookerTile\",\"DbtSource\",\"DbtModel\",\"DbtModelColumn\",\"DbtTest\",\"DbtProcess\",\"Process\",\"S3Object\",\"S3Bucket\",\"SodaCheck\"]",
+            "showInOverview": "false",
+            "customMetadataVersion": "v2",
+            "glossaryTypeList": "[\"AtlasGlossary\",\"AtlasGlossaryCategory\",\"AtlasGlossaryTerm\"]",
+            "enumType": "",
+            "isEnum": "false",
+            "multiValueSelect": "false",
+            "domainTypesList": "[\"DataDomain\",\"DataProduct\"]",
+            "allowSearch": "false",
+            "applicableDomains": "[\"default/domain/*/super\"]",
+            "maxStrLength": "100000000",
+            "allowFiltering": "true",
+            "otherAssetTypeList": "[]",
+            "applicableEntityTypes": "[\"Asset\"]",
+            "applicableConnections": "[\"default/tableau/1759253547\",\"default/snowflake/1758066177\",\"default/s3/1755796078\",\"default/snowflake/1755204870\",\"default/postgres/1754442444\",\"default/looker/1754001325\",\"default/soda/1754072042\",\"default/fivetran/1753920517\",\"default/anomalo/1753919534\",\"default/databricks/1753817293\",\"default/postgres/1752242016\",\"default/snowflake/1750080177\",\"default/dbt/1750080369\",\"default/mssql/1750080026\",\"default/sigma/1743011822\"]",
+            "primitiveType": "string"
+          },
+          "displayName": "Attribute",
+          "isDefaultValueNull": false,
+          "indexTypeESConfig": {
+            "normalizer": "atlan_normalizer",
+            "ignore_above": 5120
+          },
+          "indexTypeESFields": {
+            "text": {
+              "analyzer": "atlan_text_analyzer",
+              "type": "text"
+            }
+          }
+        }
+      ],
+      "displayName": "BigID"
+    },
+    {
+      "category": "BUSINESS_METADATA",
+      "guid": "8c1d0100-6584-4458-8c1b-b984c85a5e82",
+      "createdBy": "service-account-apikey-c28b87f7-6b7c-4347-8505-cb143e5ae794",
+      "updatedBy": "service-account-atlan-argo",
+      "createTime": 1743022517049,
+      "updateTime": 1767832333001,
+      "version": 193,
+      "name": "w7zzqvTtUaXttq3arKx3lf",
+      "typeVersion": "1.0",
+      "options": {
+        "logoType": "emoji",
+        "emoji": "\ud83d\udc6a"
+      },
+      "attributeDefs": [
+        {
+          "name": "hhHgmIc7yB6h1ubcYxl3YL",
+          "typeName": "string",
+          "isOptional": true,
+          "cardinality": "SINGLE",
+          "valuesMinCount": 0,
+          "valuesMaxCount": 1,
+          "isUnique": false,
+          "isIndexable": true,
+          "includeInNotification": false,
+          "skipScrubbing": false,
+          "description": "",
+          "searchWeight": -1,
+          "indexType": "STRING",
+          "options": {
+            "customType": "users",
+            "customApplicableEntityTypes": "[\"S3Object\",\"LookerLook\",\"TableauSite\",\"SnowflakeStream\",\"ModeCollection\",\"LookerDashboard\",\"PowerBIWorkspace\",\"Collection\",\"AtlasGlossaryCategory\",\"TableauFlow\",\"LookerView\",\"TableauProject\",\"LookerExplore\",\"ModeReport\",\"PowerBIColumn\",\"Query\",\"ColumnProcess\",\"SalesforceDashboard\",\"SalesforceObject\",\"BIProcess\",\"DbtModelColumn\",\"S3Bucket\",\"SigmaDataElement\",\"DataStudioAsset\",\"DbtProcess\",\"DbtModel\",\"PowerBIDataset\",\"Column\",\"DbtMetric\",\"TableauDashboard\",\"SigmaDataset\",\"LookerQuery\",\"APISpec\",\"MetabaseDashboard\",\"Process\",\"PowerBIDashboard\",\"APIPath\",\"ModeChart\",\"PowerBIDataflow\",\"SalesforceField\",\"GCSObject\",\"SalesforceReport\",\"View\",\"Folder\",\"TableauMetric\",\"MaterialisedView\",\"PresetDashboard\",\"PowerBIDatasource\",\"ModeWorkspace\",\"SigmaPage\",\"LookerField\",\"SigmaWorkbook\",\"PowerBIMeasure\",\"TableauWorkbook\",\"LookerModel\",\"MetabaseCollection\",\"ModeQuery\",\"GCSBucket\",\"LookerTile\",\"Table\",\"PowerBITile\",\"PowerBIPage\",\"SalesforceOrganization\",\"PresetWorkspace\",\"TableauDatasource\",\"PresetDataset\",\"TableauCalculatedField\",\"LookerFolder\",\"TableauWorksheet\",\"MetabaseQuestion\",\"AtlasGlossary\",\"PresetChart\",\"PowerBITable\",\"LookerProject\",\"SnowflakePipe\",\"PowerBIReport\",\"SigmaDatasetColumn\",\"TableauDatasourceField\",\"TablePartition\",\"AtlasGlossaryTerm\",\"SigmaDataElementField\",\"Schema\",\"Database\",\"DbtColumnProcess\"]",
+            "showInOverview": "false",
+            "allowSearch": "false",
+            "maxStrLength": "100000000",
+            "allowFiltering": "true",
+            "isEnum": "false",
+            "applicableEntityTypes": "[\"Asset\"]",
+            "multiValueSelect": "true",
+            "primitiveType": "users"
+          },
+          "displayName": "Responsible",
+          "isDefaultValueNull": false,
+          "indexTypeESConfig": {
+            "normalizer": "atlan_normalizer",
+            "ignore_above": 5120
+          },
+          "indexTypeESFields": {
+            "text": {
+              "analyzer": "atlan_text_analyzer",
+              "type": "text"
+            }
+          }
+        }
+      ],
+      "displayName": "SDK GENERATED SCHEMA"
+    },
+    {
+      "category": "BUSINESS_METADATA",
+      "guid": "0e3590b2-d1e2-4da5-b16b-14ac173c5e8a",
+      "createdBy": "gene.arnold",
+      "updatedBy": "gene.arnold",
+      "createTime": 1772234421838,
+      "updateTime": 1772234704648,
+      "version": 4,
+      "name": "QuvKONzxki7kWudvIBujyh",
+      "description": "",
+      "typeVersion": "1.0",
+      "options": {},
+      "attributeDefs": [
+        {
+          "name": "ukSgk5BASkZJWzYq7vH0Yg",
+          "typeName": "string",
+          "isOptional": true,
+          "cardinality": "SINGLE",
+          "valuesMinCount": 0,
+          "valuesMaxCount": 1,
+          "isUnique": false,
+          "isIndexable": true,
+          "includeInNotification": false,
+          "skipScrubbing": false,
+          "description": "",
+          "searchWeight": -1,
+          "indexType": "STRING",
+          "options": {
+            "applicableGlossaries": "[]",
+            "aiAssetsTypeList": "[]",
+            "assetTypesList": "[\"Table\",\"CustomEntity::Genie Space\"]",
+            "showInOverview": "true",
+            "customMetadataVersion": "v2",
+            "glossaryTypeList": "[]",
+            "enumType": "",
+            "isEnum": "false",
+            "multiValueSelect": "false",
+            "domainTypesList": "[]",
+            "allowSearch": "false",
+            "applicableDomains": "[]",
+            "maxStrLength": "100000000",
+            "allowFiltering": "true",
+            "otherAssetTypeList": "[]",
+            "applicableEntityTypes": "[\"Asset\"]",
+            "applicableConnections": "[\"default/genie-spaces/1772227846\",\"default/snowflake/1758066177\",\"default/snowflake/1755204870\",\"default/snowflake/1750080177\"]",
+            "primitiveType": "string"
+          },
+          "displayName": "Color",
+          "isDefaultValueNull": false,
+          "indexTypeESConfig": {
+            "normalizer": "atlan_normalizer",
+            "ignore_above": 5120
+          },
+          "indexTypeESFields": {
+            "text": {
+              "analyzer": "atlan_text_analyzer",
+              "type": "text"
+            }
+          }
+        }
+      ],
+      "displayName": "New_Test"
+    },
+    {
+      "category": "BUSINESS_METADATA",
+      "guid": "689aea04-b666-4812-b77f-990d4690592a",
+      "createdBy": "gene.arnold",
+      "updatedBy": "gene.arnold",
+      "createTime": 1764643971309,
+      "updateTime": 1772234891541,
+      "version": 43,
+      "name": "elXtg44TRCF1R2Ax8CF8b4",
+      "description": "",
+      "typeVersion": "1.0",
+      "options": {},
+      "attributeDefs": [
+        {
+          "name": "lolfLT5X17jvjMRCmvzxxd",
+          "typeName": "string",
+          "isOptional": true,
+          "cardinality": "SINGLE",
+          "valuesMinCount": 0,
+          "valuesMaxCount": 1,
+          "isUnique": false,
+          "isIndexable": true,
+          "includeInNotification": false,
+          "skipScrubbing": false,
+          "description": "",
+          "searchWeight": -1,
+          "indexType": "STRING",
+          "options": {
+            "applicableGlossaries": "[]",
+            "aiAssetsTypeList": "[]",
+            "assetTypesList": "[\"CustomEntity::Genie Space\",\"CustomEntity::Air Quality Monitor\",\"CustomEntity::Door Sensor\",\"CustomEntity::Motion Detector\",\"CustomEntity::Smart Thermostat\",\"CustomEntity::Temperature Sensor\"]",
+            "showInOverview": "true",
+            "customMetadataVersion": "v2",
+            "glossaryTypeList": "[]",
+            "enumType": "",
+            "isEnum": "false",
+            "multiValueSelect": "false",
+            "domainTypesList": "[]",
+            "allowSearch": "false",
+            "applicableDomains": "[]",
+            "maxStrLength": "100000000",
+            "allowFiltering": "true",
+            "otherAssetTypeList": "[]",
+            "applicableEntityTypes": "[\"Asset\"]",
+            "applicableConnections": "[\"default/iot-devices/1764644670\"]",
+            "primitiveType": "string"
+          },
+          "displayName": "Field_One",
+          "isDefaultValueNull": false,
+          "indexTypeESConfig": {
+            "normalizer": "atlan_normalizer",
+            "ignore_above": 5120
+          },
+          "indexTypeESFields": {
+            "text": {
+              "analyzer": "atlan_text_analyzer",
+              "type": "text"
+            }
+          }
+        }
+      ],
+      "displayName": "IoT Details"
+    },
+    {
+      "category": "BUSINESS_METADATA",
+      "guid": "f9bbbc48-d6da-491c-8e94-d15c75818244",
+      "createdBy": "gene.arnold",
+      "updatedBy": "service-account-atlan-argo",
+      "createTime": 1758829847078,
+      "updateTime": 1767832333162,
+      "version": 112,
+      "name": "BAbXlriC0XpvRJyzDBOHhV",
+      "description": "",
+      "typeVersion": "1.0",
+      "options": {
+        "imageId": null,
+        "logoType": "emoji",
+        "emoji": "\ud83d\udc4d\ufe0f",
+        "iconName": null
+      },
+      "attributeDefs": [
+        {
+          "name": "by7DdkGIVn1AJC3DXTSPg8",
+          "typeName": "string",
+          "isOptional": true,
+          "cardinality": "SINGLE",
+          "valuesMinCount": 0,
+          "valuesMaxCount": 1,
+          "isUnique": false,
+          "isIndexable": true,
+          "includeInNotification": false,
+          "skipScrubbing": false,
+          "description": "",
+          "searchWeight": -1,
+          "indexType": "STRING",
+          "options": {
+            "applicableGlossaries": "[]",
+            "aiAssetsTypeList": "[\"AIModel\"]",
+            "assetTypesList": "[\"Table\",\"View\",\"TablePartition\",\"MaterialisedView\",\"Column\",\"DbtProcess\",\"SnowflakeStream\",\"SnowflakeDynamicTable\",\"SnowflakeStage\",\"Process\",\"Database\",\"Procedure\",\"Schema\"]",
+            "showInOverview": "false",
+            "customMetadataVersion": "v2",
+            "glossaryTypeList": "[]",
+            "enumType": "",
+            "isEnum": "false",
+            "multiValueSelect": "false",
+            "domainTypesList": "[]",
+            "allowSearch": "false",
+            "applicableDomains": "[]",
+            "maxStrLength": "100000000",
+            "allowFiltering": "true",
+            "otherAssetTypeList": "[]",
+            "applicableEntityTypes": "[\"Asset\"]",
+            "applicableConnections": "[]",
+            "primitiveType": "string"
+          },
+          "displayName": "Field One",
+          "isDefaultValueNull": false,
+          "indexTypeESConfig": {
+            "normalizer": "atlan_normalizer",
+            "ignore_above": 5120
+          },
+          "indexTypeESFields": {
+            "text": {
+              "analyzer": "atlan_text_analyzer",
+              "type": "text"
+            }
+          }
+        },
+        {
+          "name": "W4CmD1UP61cCxqUuxikoT3",
+          "typeName": "string",
+          "isOptional": true,
+          "cardinality": "SINGLE",
+          "valuesMinCount": 0,
+          "valuesMaxCount": 1,
+          "isUnique": false,
+          "isIndexable": true,
+          "includeInNotification": false,
+          "skipScrubbing": false,
+          "description": "",
+          "searchWeight": -1,
+          "indexType": "STRING",
+          "options": {
+            "applicableGlossaries": "[]",
+            "aiAssetsTypeList": "[\"AIModel\"]",
+            "assetTypesList": "[\"Table\",\"View\",\"TablePartition\",\"MaterialisedView\",\"Column\",\"DbtProcess\",\"SnowflakeStream\",\"SnowflakeDynamicTable\",\"SnowflakeStage\",\"Process\",\"Database\",\"Procedure\",\"Schema\"]",
+            "showInOverview": "false",
+            "customMetadataVersion": "v2",
+            "glossaryTypeList": "[]",
+            "enumType": "",
+            "isEnum": "false",
+            "multiValueSelect": "false",
+            "domainTypesList": "[]",
+            "allowSearch": "false",
+            "applicableDomains": "[]",
+            "maxStrLength": "100000000",
+            "allowFiltering": "true",
+            "otherAssetTypeList": "[]",
+            "applicableEntityTypes": "[\"Asset\"]",
+            "applicableConnections": "[]",
+            "primitiveType": "string"
+          },
+          "displayName": "Field Two",
+          "isDefaultValueNull": false,
+          "indexTypeESConfig": {
+            "normalizer": "atlan_normalizer",
+            "ignore_above": 5120
+          },
+          "indexTypeESFields": {
+            "text": {
+              "analyzer": "atlan_text_analyzer",
+              "type": "text"
+            }
+          }
+        },
+        {
+          "name": "uTP4WKlFVAPmVcz5MLqLVv",
+          "typeName": "int",
+          "isOptional": true,
+          "cardinality": "SINGLE",
+          "valuesMinCount": 0,
+          "valuesMaxCount": 1,
+          "isUnique": false,
+          "isIndexable": true,
+          "includeInNotification": false,
+          "skipScrubbing": false,
+          "description": "",
+          "searchWeight": -1,
+          "options": {
+            "applicableGlossaries": "[]",
+            "aiAssetsTypeList": "[\"AIModel\"]",
+            "assetTypesList": "[\"AIApplication\",\"AIModel\",\"Table\",\"View\",\"TablePartition\",\"MaterialisedView\",\"Column\",\"DbtProcess\",\"SnowflakeStream\",\"SnowflakeDynamicTable\",\"SnowflakeStage\",\"Process\",\"Database\",\"Procedure\",\"Schema\"]",
+            "showInOverview": "true",
+            "customMetadataVersion": "v2",
+            "glossaryTypeList": "[]",
+            "isEnum": "false",
+            "multiValueSelect": "false",
+            "hasTimePrecision": "false",
+            "domainTypesList": "[]",
+            "allowSearch": "false",
+            "applicableDomains": "[]",
+            "maxStrLength": "100000000",
+            "allowFiltering": "true",
+            "otherAssetTypeList": "[]",
+            "applicableEntityTypes": "[\"Asset\"]",
+            "applicableConnections": "[]",
+            "primitiveType": "int"
+          },
+          "displayName": "Number One",
+          "isDefaultValueNull": false
+        },
+        {
+          "name": "UHirwiMHLNZd7IyP0roGqW",
+          "typeName": "int",
+          "isOptional": true,
+          "cardinality": "SINGLE",
+          "valuesMinCount": 0,
+          "valuesMaxCount": 1,
+          "isUnique": false,
+          "isIndexable": true,
+          "includeInNotification": false,
+          "skipScrubbing": false,
+          "description": "",
+          "searchWeight": -1,
+          "options": {
+            "applicableGlossaries": "[]",
+            "aiAssetsTypeList": "[\"AIModel\"]",
+            "assetTypesList": "[\"AIApplication\",\"AIModel\",\"Table\",\"View\",\"TablePartition\",\"MaterialisedView\",\"Column\",\"DbtProcess\",\"SnowflakeStream\",\"SnowflakeDynamicTable\",\"SnowflakeStage\",\"Process\",\"Database\",\"Procedure\",\"Schema\"]",
+            "showInOverview": "true",
+            "customMetadataVersion": "v2",
+            "glossaryTypeList": "[]",
+            "isEnum": "false",
+            "multiValueSelect": "false",
+            "hasTimePrecision": "false",
+            "domainTypesList": "[]",
+            "allowSearch": "false",
+            "applicableDomains": "[]",
+            "maxStrLength": "100000000",
+            "allowFiltering": "true",
+            "otherAssetTypeList": "[]",
+            "applicableEntityTypes": "[\"Asset\"]",
+            "applicableConnections": "[]",
+            "primitiveType": "int"
+          },
+          "displayName": "Number Two",
+          "isDefaultValueNull": false
+        }
+      ],
+      "displayName": "Model Data"
+    },
+    {
+      "category": "BUSINESS_METADATA",
+      "guid": "d08d0d89-5e5c-499b-8174-d2c849c399ff",
+      "createdBy": "gene.arnold",
+      "updatedBy": "gene.arnold",
+      "createTime": 1772228726254,
+      "updateTime": 1772234633138,
+      "version": 17,
+      "name": "nTLJOfek3qpCsHpuEtucDI",
+      "description": "",
+      "typeVersion": "1.0",
+      "options": {
+        "imageId": null,
+        "logoType": "emoji",
+        "emoji": "\ud83e\uddde\u200d\u2642\ufe0f",
+        "iconName": null
+      },
+      "attributeDefs": [
+        {
+          "name": "KX63mpjT0Zo8ZuIeXSgOMK",
+          "typeName": "string",
+          "isOptional": true,
+          "cardinality": "SINGLE",
+          "valuesMinCount": 0,
+          "valuesMaxCount": 1,
+          "isUnique": false,
+          "isIndexable": true,
+          "includeInNotification": false,
+          "skipScrubbing": false,
+          "description": "Unique Genie Space ID",
+          "searchWeight": -1,
+          "indexType": "STRING",
+          "options": {
+            "applicableGlossaries": "[]",
+            "aiAssetsTypeList": "[]",
+            "assetTypesList": "[\"CustomEntity::Genie Space\"]",
+            "showInOverview": "true",
+            "customMetadataVersion": "v2",
+            "glossaryTypeList": "[]",
+            "enumType": "",
+            "isEnum": "false",
+            "multiValueSelect": "false",
+            "domainTypesList": "[]",
+            "allowSearch": "false",
+            "applicableDomains": "[]",
+            "maxStrLength": "100000000",
+            "allowFiltering": "true",
+            "otherAssetTypeList": "[]",
+            "applicableEntityTypes": "[\"Asset\"]",
+            "applicableConnections": "[\"default/genie-spaces/1772227846\"]",
+            "primitiveType": "string"
+          },
+          "displayName": "spaceId",
+          "isDefaultValueNull": false,
+          "indexTypeESConfig": {
+            "normalizer": "atlan_normalizer",
+            "ignore_above": 5120
+          },
+          "indexTypeESFields": {
+            "text": {
+              "analyzer": "atlan_text_analyzer",
+              "type": "text"
+            }
+          }
+        },
+        {
+          "name": "c38PoVlGTlAOfsGJIt63wd",
+          "typeName": "string",
+          "isOptional": true,
+          "cardinality": "SINGLE",
+          "valuesMinCount": 0,
+          "valuesMaxCount": 1,
+          "isUnique": false,
+          "isIndexable": true,
+          "includeInNotification": false,
+          "skipScrubbing": false,
+          "description": "SQL Warehouse ID",
+          "searchWeight": -1,
+          "indexType": "STRING",
+          "options": {
+            "applicableGlossaries": "[]",
+            "aiAssetsTypeList": "[]",
+            "assetTypesList": "[\"CustomEntity::Genie Space\"]",
+            "showInOverview": "true",
+            "customMetadataVersion": "v2",
+            "glossaryTypeList": "[]",
+            "enumType": "",
+            "isEnum": "false",
+            "multiValueSelect": "false",
+            "domainTypesList": "[]",
+            "allowSearch": "false",
+            "applicableDomains": "[]",
+            "maxStrLength": "100000000",
+            "allowFiltering": "true",
+            "otherAssetTypeList": "[]",
+            "applicableEntityTypes": "[\"Asset\"]",
+            "applicableConnections": "[\"default/genie-spaces/1772227846\"]",
+            "primitiveType": "string"
+          },
+          "displayName": "warehouseId",
+          "isDefaultValueNull": false,
+          "indexTypeESConfig": {
+            "normalizer": "atlan_normalizer",
+            "ignore_above": 5120
+          },
+          "indexTypeESFields": {
+            "text": {
+              "analyzer": "atlan_text_analyzer",
+              "type": "text"
+            }
+          }
+        },
+        {
+          "name": "ZEzMwGWo1VDJ7ecUvyZwcN",
+          "typeName": "int",
+          "isOptional": true,
+          "cardinality": "SINGLE",
+          "valuesMinCount": 0,
+          "valuesMaxCount": 1,
+          "isUnique": false,
+          "isIndexable": true,
+          "includeInNotification": false,
+          "skipScrubbing": false,
+          "description": "Number of tables used",
+          "searchWeight": -1,
+          "options": {
+            "applicableGlossaries": "[]",
+            "aiAssetsTypeList": "[]",
+            "assetTypesList": "[\"CustomEntity::Genie Space\"]",
+            "showInOverview": "true",
+            "customMetadataVersion": "v2",
+            "glossaryTypeList": "[]",
+            "isEnum": "false",
+            "multiValueSelect": "false",
+            "isRichText": "false",
+            "hasTimePrecision": "false",
+            "domainTypesList": "[]",
+            "allowSearch": "false",
+            "applicableDomains": "[]",
+            "maxStrLength": "100000000",
+            "allowFiltering": "true",
+            "otherAssetTypeList": "[]",
+            "applicableEntityTypes": "[\"Asset\"]",
+            "applicableConnections": "[\"default/genie-spaces/1772227846\"]",
+            "primitiveType": "int"
+          },
+          "displayName": "tableCount",
+          "isDefaultValueNull": false
+        },
+        {
+          "name": "Ha3TtFxyPaqNpD6m27ylLJ",
+          "typeName": "string",
+          "isOptional": true,
+          "cardinality": "SINGLE",
+          "valuesMinCount": 0,
+          "valuesMaxCount": 1,
+          "isUnique": false,
+          "isIndexable": true,
+          "includeInNotification": false,
+          "skipScrubbing": false,
+          "description": "List of table names",
+          "searchWeight": -1,
+          "indexType": "STRING",
+          "options": {
+            "applicableGlossaries": "[]",
+            "aiAssetsTypeList": "[]",
+            "assetTypesList": "[\"CustomEntity::Genie Space\"]",
+            "showInOverview": "true",
+            "customMetadataVersion": "v2",
+            "glossaryTypeList": "[]",
+            "enumType": "",
+            "isEnum": "false",
+            "multiValueSelect": "false",
+            "isRichText": "true",
+            "domainTypesList": "[]",
+            "allowSearch": "false",
+            "applicableDomains": "[]",
+            "maxStrLength": "100000000",
+            "allowFiltering": "true",
+            "otherAssetTypeList": "[]",
+            "applicableEntityTypes": "[\"Asset\"]",
+            "applicableConnections": "[\"default/genie-spaces/1772227846\"]",
+            "primitiveType": "string"
+          },
+          "displayName": "tables",
+          "isDefaultValueNull": false,
+          "indexTypeESConfig": {
+            "normalizer": "atlan_normalizer",
+            "ignore_above": 5120
+          },
+          "indexTypeESFields": {
+            "text": {
+              "analyzer": "atlan_text_analyzer",
+              "type": "text"
+            }
+          }
+        },
+        {
+          "name": "dV10Fsqy7yslHyHdzgJnQF",
+          "typeName": "boolean",
+          "isOptional": true,
+          "cardinality": "SINGLE",
+          "valuesMinCount": 0,
+          "valuesMaxCount": 1,
+          "isUnique": false,
+          "isIndexable": true,
+          "includeInNotification": false,
+          "skipScrubbing": false,
+          "description": "Has business rules",
+          "searchWeight": -1,
+          "options": {
+            "applicableGlossaries": "[]",
+            "aiAssetsTypeList": "[]",
+            "assetTypesList": "[\"CustomEntity::Genie Space\"]",
+            "showInOverview": "true",
+            "customMetadataVersion": "v2",
+            "glossaryTypeList": "[]",
+            "isEnum": "false",
+            "multiValueSelect": "false",
+            "isRichText": "false",
+            "hasTimePrecision": "false",
+            "domainTypesList": "[]",
+            "allowSearch": "false",
+            "applicableDomains": "[]",
+            "maxStrLength": "100000000",
+            "allowFiltering": "true",
+            "otherAssetTypeList": "[]",
+            "applicableEntityTypes": "[\"Asset\"]",
+            "applicableConnections": "[\"default/genie-spaces/1772227846\"]",
+            "primitiveType": "boolean"
+          },
+          "displayName": "hasInstructions",
+          "isDefaultValueNull": false
+        },
+        {
+          "name": "teY7CAaqiyV7CNv8i7raUe",
+          "typeName": "string",
+          "isOptional": true,
+          "cardinality": "SINGLE",
+          "valuesMinCount": 0,
+          "valuesMaxCount": 1,
+          "isUnique": false,
+          "isIndexable": true,
+          "includeInNotification": false,
+          "skipScrubbing": false,
+          "description": "",
+          "searchWeight": -1,
+          "indexType": "STRING",
+          "options": {
+            "applicableGlossaries": "[]",
+            "aiAssetsTypeList": "[]",
+            "assetTypesList": "[\"CustomEntity::Genie Space\"]",
+            "showInOverview": "true",
+            "customMetadataVersion": "v2",
+            "glossaryTypeList": "[]",
+            "enumType": "",
+            "isEnum": "false",
+            "multiValueSelect": "false",
+            "domainTypesList": "[]",
+            "allowSearch": "false",
+            "applicableDomains": "[]",
+            "maxStrLength": "100000000",
+            "allowFiltering": "true",
+            "otherAssetTypeList": "[]",
+            "applicableEntityTypes": "[\"Asset\"]",
+            "applicableConnections": "[\"default/genie-spaces/1772227846\"]",
+            "primitiveType": "string"
+          },
+          "displayName": "color",
+          "isDefaultValueNull": false,
+          "indexTypeESConfig": {
+            "normalizer": "atlan_normalizer",
+            "ignore_above": 5120
+          },
+          "indexTypeESFields": {
+            "text": {
+              "analyzer": "atlan_text_analyzer",
+              "type": "text"
+            }
+          }
+        }
+      ],
+      "displayName": "Genie Spaces Details"
+    }
+  ]
+}

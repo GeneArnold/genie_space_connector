@@ -1,0 +1,4 @@
+typeName,name,qualifiedName,glossaryQualifiedName,shortDescription,longDescription
+AtlasGlossaryTerm,Genie Space,default/glossary/genie-glossary/genie-space,default/glossary/genie-glossary,A Databricks AI-powered analytics workspace,Genie Spaces enable natural language queries across connected data sources using AI
+AtlasGlossaryTerm,Warehouse,default/glossary/genie-glossary/warehouse,default/glossary/genie-glossary,SQL compute resource in Databricks,A warehouse provides the compute power for executing SQL queries in Genie Spaces
+AtlasGlossaryTerm,Natural Language Query,default/glossary/genie-glossary/natural-language-query,default/glossary/genie-glossary,Question asked in plain English,Users can ask questions in plain language and Genie converts them to SQL

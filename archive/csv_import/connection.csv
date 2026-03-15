@@ -1,0 +1,2 @@
+typeName,name,connectorName,qualifiedName,description,icon
+Connection,Databricks Genie Spaces,databricks-genie-spaces,default/databricks-genie-spaces/1772737488371,AI-powered analytics workspaces from Databricks,https://unpkg.com/ionicons@7.1.0/dist/svg/sparkles-outline.svg

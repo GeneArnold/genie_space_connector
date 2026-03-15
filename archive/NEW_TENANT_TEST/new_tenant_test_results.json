@@ -1,0 +1,11 @@
+{
+  "tenant": "https://fs3.atlan.com",
+  "timestamp": "2026-03-05T18:43:52.733297",
+  "created": {
+    "connector_type": "databricks-genie-spaces-test",
+    "connection_qn": "default/databricks-genie-spaces-test/1772754205",
+    "metadata_set": null,
+    "test_asset_guid": "a51ef0b5-970a-4219-994a-fa9d27e3ee2a"
+  },
+  "field_mapping": {}
+}

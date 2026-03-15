@@ -1,0 +1,128 @@
+[
+  {
+    "genie_space": {
+      "typeName": "CustomEntity",
+      "attributes": {
+        "name": "Wide World Importers - Processed Gold",
+        "qualifiedName": "genie-spaces/01f10ea33fc010dcb2dc604b75ac4336",
+        "assetUserDefinedType": "Genie Space",
+        "description": "AI-powered analytics space using 0 tables",
+        "customAttributes": {
+          "spaceId": "01f10ea33fc010dcb2dc604b75ac4336",
+          "warehouseId": "2b6f29859d604d29",
+          "tableCount": 0,
+          "joinCount": 0,
+          "computedFieldCount": 0
+        }
+      }
+    },
+    "lineage_processes": [],
+    "upstream_count": 0,
+    "total_relationships": 0
+  },
+  {
+    "genie_space": {
+      "typeName": "CustomEntity",
+      "attributes": {
+        "name": "POV Use-case - Genie",
+        "qualifiedName": "genie-spaces/01f0f305ce961a58a48e91737a868b11",
+        "assetUserDefinedType": "Genie Space",
+        "description": "AI-powered analytics space using 0 tables",
+        "customAttributes": {
+          "spaceId": "01f0f305ce961a58a48e91737a868b11",
+          "warehouseId": "2b6f29859d604d29",
+          "tableCount": 0,
+          "joinCount": 0,
+          "computedFieldCount": 0
+        }
+      }
+    },
+    "lineage_processes": [],
+    "upstream_count": 0,
+    "total_relationships": 0
+  },
+  {
+    "genie_space": {
+      "typeName": "CustomEntity",
+      "attributes": {
+        "name": "FinServ Compliance Demo",
+        "qualifiedName": "genie-spaces/01f0f23ea57f1254b88479b429e6d774",
+        "assetUserDefinedType": "Genie Space",
+        "description": "AI-powered analytics space using 0 tables",
+        "customAttributes": {
+          "spaceId": "01f0f23ea57f1254b88479b429e6d774",
+          "warehouseId": "2b6f29859d604d29",
+          "tableCount": 0,
+          "joinCount": 0,
+          "computedFieldCount": 0
+        }
+      }
+    },
+    "lineage_processes": [],
+    "upstream_count": 0,
+    "total_relationships": 0
+  },
+  {
+    "genie_space": {
+      "typeName": "CustomEntity",
+      "attributes": {
+        "name": "Revenue Analytics Demo",
+        "qualifiedName": "genie-spaces/01f0f1bfdec31f25ae76e4766b9383ba",
+        "assetUserDefinedType": "Genie Space",
+        "description": "AI-powered analytics space using 0 tables",
+        "customAttributes": {
+          "spaceId": "01f0f1bfdec31f25ae76e4766b9383ba",
+          "warehouseId": "2b6f29859d604d29",
+          "tableCount": 0,
+          "joinCount": 0,
+          "computedFieldCount": 0
+        }
+      }
+    },
+    "lineage_processes": [],
+    "upstream_count": 0,
+    "total_relationships": 0
+  },
+  {
+    "genie_space": {
+      "typeName": "CustomEntity",
+      "attributes": {
+        "name": "New Space",
+        "qualifiedName": "genie-spaces/01f098b00bed1d2f915c88336bf5c0e7",
+        "assetUserDefinedType": "Genie Space",
+        "description": "AI-powered analytics space using 0 tables",
+        "customAttributes": {
+          "spaceId": "01f098b00bed1d2f915c88336bf5c0e7",
+          "warehouseId": "2b6f29859d604d29",
+          "tableCount": 0,
+          "joinCount": 0,
+          "computedFieldCount": 0
+        }
+      }
+    },
+    "lineage_processes": [],
+    "upstream_count": 0,
+    "total_relationships": 0
+  },
+  {
+    "genie_space": {
+      "typeName": "CustomEntity",
+      "attributes": {
+        "name": "New Space",
+        "qualifiedName": "genie-spaces/01f031b6445414dabfa8acfebe9f598f",
+        "assetUserDefinedType": "Genie Space",
+        "description": "AI-powered analytics space using 0 tables",
+        "customAttributes": {
+          "spaceId": "01f031b6445414dabfa8acfebe9f598f",
+          "warehouseId": "ca43e87568a0b22e",
+          "tableCount": 0,
+          "joinCount": 0,
+          "computedFieldCount": 0
+        }
+      }
+    },
+    "lineage_processes": [],
+    "upstream_count": 0,
+    "total_relationships": 0
+  }
+]

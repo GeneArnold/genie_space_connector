@@ -1,0 +1,75 @@
+{
+  "metadata_set_name": "nTLJOfek3qpCsHpuEtucDI",
+  "metadata_set_display_name": "Genie Spaces Details",
+  "fields": {
+    "spaceId": {
+      "hash": "KX63mpjT0Zo8ZuIeXSgOMK",
+      "type": "string",
+      "displayName": "spaceId"
+    },
+    "warehouseId": {
+      "hash": "c38PoVlGTlAOfsGJIt63wd",
+      "type": "string",
+      "displayName": "warehouseId"
+    },
+    "tableCount": {
+      "hash": "ZEzMwGWo1VDJ7ecUvyZwcN",
+      "type": "int",
+      "displayName": "tableCount"
+    },
+    "tables": {
+      "hash": "Ha3TtFxyPaqNpD6m27ylLJ",
+      "type": "string",
+      "displayName": "tables"
+    },
+    "hasInstructions": {
+      "hash": "dV10Fsqy7yslHyHdzgJnQF",
+      "type": "boolean",
+      "displayName": "hasInstructions"
+    },
+    "category": {
+      "hash": "TgYF35QzgVSb1j5zMgu4qK",
+      "type": "string",
+      "displayName": "category"
+    },
+    "createdBy": {
+      "hash": "Wd9wBbtQ5c04xJsQn8Awlw",
+      "type": "string",
+      "displayName": "createdBy"
+    },
+    "totalQueries": {
+      "hash": "SIB5idymXQ6OT8fjMAfg7M",
+      "type": "int",
+      "displayName": "totalQueries"
+    },
+    "uniqueUsers": {
+      "hash": "mGi1Nw9gCILDFNlculWwbD",
+      "type": "int",
+      "displayName": "uniqueUsers"
+    },
+    "lastAccessed": {
+      "hash": "K7YB8N8GFWLqF5gd3iU9sY",
+      "type": "date",
+      "displayName": "lastAccessed"
+    },
+    "avgResponseTime": {
+      "hash": "J1iAvfX8DAmmwHRLku7ZES",
+      "type": "int",
+      "displayName": "avgResponseTime"
+    }
+  },
+  "simple_mapping": {
+    "spaceId": "KX63mpjT0Zo8ZuIeXSgOMK",
+    "warehouseId": "c38PoVlGTlAOfsGJIt63wd",
+    "tableCount": "ZEzMwGWo1VDJ7ecUvyZwcN",
+    "tables": "Ha3TtFxyPaqNpD6m27ylLJ",
+    "hasInstructions": "dV10Fsqy7yslHyHdzgJnQF",
+    "category": "TgYF35QzgVSb1j5zMgu4qK",
+    "createdBy": "Wd9wBbtQ5c04xJsQn8Awlw",
+    "totalQueries": "SIB5idymXQ6OT8fjMAfg7M",
+    "uniqueUsers": "mGi1Nw9gCILDFNlculWwbD",
+    "lastAccessed": "K7YB8N8GFWLqF5gd3iU9sY",
+    "avgResponseTime": "J1iAvfX8DAmmwHRLku7ZES"
+  },
+  "fetched_at": "2026-03-05T16:33:48.478955"
+}
