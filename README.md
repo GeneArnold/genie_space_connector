@@ -2,16 +2,23 @@
 
 A Python connector that extracts Databricks Genie Spaces metadata and syncs it to Atlan as CustomEntity assets.
 
-## Quick Start
+## Getting Started (From GitHub)
 
-### 1. Install Dependencies
+### 1. Clone the Repository
+```bash
+git clone https://github.com/GeneArnold/genie_space_connector.git
+cd genie_space_connector
+```
+
+### 2. Set Up Python Environment
 ```bash
 python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-### 2. Configure `.env`
+### 3. Configure Environment Variables
+Create a `.env` file in the project root:
 ```env
 DATABRICKS_TOKEN=your_token
 DATABRICKS_HOST=https://your-workspace.cloud.databricks.com
@@ -19,14 +26,24 @@ ATLAN_BASE_URL=https://your-instance.atlan.com
 ATLAN_API_KEY=your_api_key
 ```
 
-### 3. Extract Genie Spaces Data
+### 4. Run the Demo
+
+#### Option A: Automated Demo (Recommended)
 ```bash
-python archive/explore_genie_spaces_detailed.py
+./RUN_DEMO.sh
+```
+This interactive script will guide you through the complete workflow.
+
+#### Option B: Manual Execution
+```bash
+# Extract from Databricks and sync to Atlan
+python 01_create_genie_connection.py      # One-time setup
+python 02_setup_genie_metadata.py          # One-time setup
+python 03_extract_and_sync_genie_spaces.py # Extract and sync
+python 04_create_lineage_wide_world.py     # Create lineage (optional)
 ```
 
-This creates:
-- `genie_spaces_detailed_analysis.json` - Complete metadata
-- `genie_spaces_atlan_preview.json` - Atlan-ready format
+See `DEMO_WORKFLOW.md` for detailed workflow options.
 
 ## What It Extracts
 
